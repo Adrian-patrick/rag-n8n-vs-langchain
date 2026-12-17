@@ -155,7 +155,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://192.168.0.6:11434/api/embeddings",
+        "url": "http://localhost:11434/api/embeddings",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={\"model\": \"nomic-embed-text\", \"prompt\": \"{{ $json.chatInput }}\"}",
@@ -173,17 +173,17 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://tvvkoehdskjwjkgsfeqc.supabase.co/rest/v1/rpc/match_documents",
+        "url": "https://YOUR_PROJECT.supabase.co/rest/v1/rpc/match_documents",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
               "name": "apikey",
-              "value": "REMOVED_SUPABASE_KEY"
+              "value": "YOUR_SUPABASE_KEY"
             },
             {
               "name": "authorization",
-              "value": "Bearer REMOVED_SUPABASE_KEY"
+              "value": "Bearer YOUR_SUPABASE_KEY"
             }
           ]
         },
@@ -227,7 +227,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://192.168.0.6:11434/api/generate",
+        "url": "http://localhost:11434/api/generate",
         "sendBody": true,
         "bodyParameters": {
           "parameters": [
@@ -314,7 +314,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://192.168.0.6:11434/api/embeddings",
+        "url": "http://localhost:11434/api/embeddings",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={\"model\": \"nomic-embed-text\", \"prompt\": \"{{$json.content}}\"}",
@@ -332,17 +332,17 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://tvvkoehdskjwjkgsfeqc.supabase.co/rest/v1/documents",
+        "url": "https://YOUR_PROJECT.supabase.co/rest/v1/documents",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
               "name": "apikey",
-              "value": "REMOVED_SUPABASE_KEY"
+              "value": "YOUR_SUPABASE_KEY"
             },
             {
               "name": "authorization",
-              "value": "Bearer REMOVED_SUPABASE_KEY"
+              "value": "Bearer YOUR_SUPABASE_KEY"
             }
           ]
         },
