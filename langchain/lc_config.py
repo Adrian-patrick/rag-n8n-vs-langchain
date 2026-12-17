@@ -35,9 +35,11 @@ def load_config() -> RAGConfig:
     load_dotenv()
 
     return RAGConfig(
-        sitemap_url=os.getenv("SITEMAP_URL", "https://pytorch.org/sitemap.xml"),
+        sitemap_url=os.getenv(
+            "SITEMAP_URL", "https://docs.pytorch.org/docs/stable/sitemap.xml"
+        ),
         url_prefixes=_csv_to_list(
-            os.getenv("URL_PREFIXES", "https://pytorch.org/docs/stable")
+            os.getenv("URL_PREFIXES", "https://docs.pytorch.org/docs/stable")
         ),
         max_urls=int(os.getenv("MAX_URLS", "60")),
         request_timeout=int(os.getenv("REQUEST_TIMEOUT", "20")),
