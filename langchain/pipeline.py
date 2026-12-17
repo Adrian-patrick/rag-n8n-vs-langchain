@@ -158,6 +158,12 @@ def ingest_documents(config: RAGConfig) -> dict[str, int]:
         url_prefixes=config.url_prefixes,
         timeout=config.request_timeout,
     )
+    if not urls:
+        raise ValueError(
+            "No URLs matched the sitemap filter. "
+            f"Check SITEMAP_URL ({config.sitemap_url}) and "
+            f"URL_PREFIXES ({','.join(config.url_prefixes)})."
+        )
     pages = load_web_documents(urls=urls, timeout=config.request_timeout)
     chunks = chunk_documents(
         documents=pages,
